@@ -36,5 +36,5 @@ dependencies {
 
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
 
-    implementation 'com.vpon:vpadnSDK:latest.release'
+    implementation 'com.vpon:vpadnSDK:5.8.+'
 }

@@ -35,9 +35,10 @@ public class MainActivity extends AppCompatActivity {
     private AdView adView = null;
     private NativeAdView nativeAdView;
 
-    private static final String MY_AD_UNIT_ID = "ca-app-pub-7987617251221645/4356477328";//TODO SET YOUR AD_UNIT_ID here
-    private static final String MY_INTERSTITIAL_UNIT_ID = "ca-app-pub-7987617251221645/1211439235";////TODO SET YOUR AD_UNIT_ID here
-    private static final String MY_NATIVE_UNIT_ID = "ca-app-pub-7987617251221645/8706785875";////TODO SET YOUR AD_UNIT_ID here
+    // Replace these Google sample Ad Unit IDs with your own AdMob Ad Unit IDs before release.
+    private static final String MY_AD_UNIT_ID = "ca-app-pub-3940256099942544/6300978111";
+    private static final String MY_INTERSTITIAL_UNIT_ID = "ca-app-pub-3940256099942544/1033173712";
+    private static final String MY_NATIVE_UNIT_ID = "ca-app-pub-3940256099942544/2247696110";
 
     private Button button1;
     private Button button2;
